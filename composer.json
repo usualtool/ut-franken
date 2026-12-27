@@ -1,0 +1,9 @@
+{
+    "name": "usualtool/ut-franken",
+    "description": "UT Framework FrankenPHP runtime bridge: worker entry + Caddyfile template",
+    "type": "library",
+    "license": "Apache-2.0",
+    "require": {
+        "php": ">=8.2"
+    }
+}
